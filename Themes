@@ -1,0 +1,100 @@
+return {
+	Darker = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(25, 25, 25)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(32.5, 32.5, 32.5)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(25, 25, 25))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(30, 30, 30),
+		["Color Stroke"] = Color3.fromRGB(40, 40, 40),
+		["Color Theme"] = Color3.fromRGB(88, 101, 242),
+		["Color Text"] = Color3.fromRGB(243, 243, 243),
+		["Color Dark Text"] = Color3.fromRGB(180, 180, 180)
+	},
+	Dark = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(40, 40, 40)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(47.5, 47.5, 47.5)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(40, 40, 40))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(45, 45, 45),
+		["Color Stroke"] = Color3.fromRGB(65, 65, 65),
+		["Color Theme"] = Color3.fromRGB(65, 150, 255),
+		["Color Text"] = Color3.fromRGB(245, 245, 245),
+		["Color Dark Text"] = Color3.fromRGB(190, 190, 190)
+	},
+	Purple = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(27.5, 25, 30)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(32.5, 32.5, 32.5)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(27.5, 25, 30))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(30, 30, 30),
+		["Color Stroke"] = Color3.fromRGB(40, 40, 40),
+		["Color Theme"] = Color3.fromRGB(150, 0, 255),
+		["Color Text"] = Color3.fromRGB(240, 240, 240),
+		["Color Dark Text"] = Color3.fromRGB(180, 180, 180)
+	},
+	BlueYellow = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(30, 90, 220)),
+			ColorSequenceKeypoint.new(0.48, Color3.fromRGB(30, 90, 220)),
+			ColorSequenceKeypoint.new(0.52, Color3.fromRGB(245, 200, 30)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(245, 200, 30))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(28, 32, 42),
+		["Color Stroke"] = Color3.fromRGB(55, 65, 85),
+		["Color Theme"] = Color3.fromRGB(245, 200, 30),
+		["Color Text"] = Color3.fromRGB(245, 245, 245),
+		["Color Dark Text"] = Color3.fromRGB(190, 195, 205)
+	},
+	CrimsonRed = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(32, 20, 22)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(46, 24, 28)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(32, 20, 22))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(36, 22, 25),
+		["Color Stroke"] = Color3.fromRGB(65, 35, 40),
+		["Color Theme"] = Color3.fromRGB(235, 55, 75),
+		["Color Text"] = Color3.fromRGB(248, 242, 243),
+		["Color Dark Text"] = Color3.fromRGB(195, 175, 178)
+	},
+	Emerald = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(18, 30, 26)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(24, 42, 36)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(18, 30, 26))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(22, 35, 31),
+		["Color Stroke"] = Color3.fromRGB(38, 62, 54),
+		["Color Theme"] = Color3.fromRGB(35, 205, 130),
+		["Color Text"] = Color3.fromRGB(240, 248, 244),
+		["Color Dark Text"] = Color3.fromRGB(175, 198, 188)
+	},
+	CyberPink = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(24, 20, 34)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(36, 26, 48)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(24, 20, 34))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(30, 24, 40),
+		["Color Stroke"] = Color3.fromRGB(62, 45, 80),
+		["Color Theme"] = Color3.fromRGB(255, 65, 165),
+		["Color Text"] = Color3.fromRGB(248, 242, 248),
+		["Color Dark Text"] = Color3.fromRGB(192, 178, 202)
+	},
+	SunsetGold = {
+		["Color Hub 1"] = ColorSequence.new({
+			ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 120, 40)),
+			ColorSequenceKeypoint.new(0.50, Color3.fromRGB(220, 65, 95)),
+			ColorSequenceKeypoint.new(1.00, Color3.fromRGB(245, 195, 45))
+		}),
+		["Color Hub 2"] = Color3.fromRGB(32, 26, 28),
+		["Color Stroke"] = Color3.fromRGB(70, 52, 55),
+		["Color Theme"] = Color3.fromRGB(255, 165, 50),
+		["Color Text"] = Color3.fromRGB(250, 245, 240),
+		["Color Dark Text"] = Color3.fromRGB(200, 185, 175)
+	}
+}
+--🇹🇷
